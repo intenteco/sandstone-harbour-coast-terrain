@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/landscape/sandstone-harbour-coast-terrain",
+  "@id": "https://ns.civics.au/ecopunk/entity/landscape/sandstone-harbour-coast-terrain",
   "slug": "sandstone-harbour-coast-terrain",
   "title": "Sydney Sandstone Harbour Coast Terrain",
   "source_repo": "eco-intent",

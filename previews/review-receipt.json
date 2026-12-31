@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 43456,
-    "path": "\\\\?\\C:\\github\\eco-intent\\sandstone-harbour-coast-terrain\\dist\\sandstone-harbour-coast-terrain.10d",
+    "path": "\\/?/<workspace>/eco-intent/sandstone-harbour-coast-terrain/dist/sandstone-harbour-coast-terrain.10d",
     "sha256": "8b7af9c2ad1d17a0ca4caa4f8443246a7acc2c71b0a659ce576246cf35519621"
   },
   "textures": {

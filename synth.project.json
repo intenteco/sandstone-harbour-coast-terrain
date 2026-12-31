@@ -5,7 +5,7 @@
   "asset_kind": "terrain",
   "work_packet": "TW-10",
   "biome_id": "sydney-sandstone-harbour-coast",
-  "entity_iri": "https://ecopunk.org/entity/landscape/sandstone-harbour-coast-terrain",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/landscape/sandstone-harbour-coast-terrain",
   "entry_source": "source/sandstone-harbour-coast-terrain.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
