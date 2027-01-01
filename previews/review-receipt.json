@@ -19,7 +19,7 @@
       7.920249938964844,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2448,
     "vertex_count": 1232,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 43456,
-    "path": "\\/?/<workspace>/eco-intent/sandstone-harbour-coast-terrain/dist/sandstone-harbour-coast-terrain.10d",
-    "sha256": "8b7af9c2ad1d17a0ca4caa4f8443246a7acc2c71b0a659ce576246cf35519621"
+    "bytes": 383808,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\sandstone-harbour-coast-terrain\\subd\\export\\sandstone-harbour-coast-terrain-pbr.10d",
+    "sha256": "a3df784a545a600b54782e3858df2e9178832e2a0e12dc0cab7b68ab8ad95510"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 365354,
+      "bytes": 4803949,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "d568e7687823605bbe0cf3f61c81c4ac7f8a37e8983b2bce0bc4ad54c593a00c",
+      "sha256": "bc205cca0c91996c8fefbf6ab95794170c4af031709b884a504da4a73357feeb",
       "width": 2048
     },
     {
-      "bytes": 217231,
+      "bytes": 4771876,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "dc97026765abc3c0fc352182b77f4f8fb2a1a57d8e1d7771386cc09216b6dc97",
+      "sha256": "07cd20a065ef4b668151aa5b443e39440f9284ac59a4ef5abf1f418c0be5dd27",
       "width": 2048
     },
     {
-      "bytes": 222062,
+      "bytes": 4763555,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "5e96b9b3387dcc40e73fe625a9a0f20d384f54a24b5c913df01063c1f36c3c2b",
+      "sha256": "b0be1bd35b90a1ef57f67ab9478a22ec6e1ef62c83642b951f11de2f586515ff",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "sandstone-harbour-coast-terrain",
-  "inspected_by_generator": false
+  ]
 }
