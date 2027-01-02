@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 68.97754669189453,
     "screen_space_ao_available": true,
@@ -60,9 +60,9 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 383808,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\sandstone-harbour-coast-terrain\\subd\\export\\sandstone-harbour-coast-terrain-pbr.10d",
-    "sha256": "a3df784a545a600b54782e3858df2e9178832e2a0e12dc0cab7b68ab8ad95510"
+    "bytes": 383744,
+    "path": "\\\\?\\C:\\github\\eco-intent\\sandstone-harbour-coast-terrain\\dist\\sandstone-harbour-coast-terrain-pbr.10d",
+    "sha256": "87e1c4264e49defc59e34fb804ece6b2f3c74e9cd4b2e2a36b29b2be84c106ed"
   },
   "textures": {
     "auto_discovered": false,
@@ -72,7 +72,7 @@
   },
   "views": [
     {
-      "bytes": 4803949,
+      "bytes": 689468,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +83,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "bc205cca0c91996c8fefbf6ab95794170c4af031709b884a504da4a73357feeb",
-      "width": 2048
+      "height": 768,
+      "sha256": "e332c427e00d54c7e7452cc27c83e08caf7f2c09b61872422419c147aa4029b1",
+      "width": 768
     },
     {
-      "bytes": 4771876,
+      "bytes": 681665,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +99,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "07cd20a065ef4b668151aa5b443e39440f9284ac59a4ef5abf1f418c0be5dd27",
-      "width": 2048
+      "height": 768,
+      "sha256": "e6a2cc8139fea5ab9324313d0915a8c4721860d9e7702e994abff9e0c993f7a5",
+      "width": 768
     },
     {
-      "bytes": 4763555,
+      "bytes": 677482,
       "camera_distance_applied": 68.97754669189453,
       "camera_distance_requested": 68.97754669189453,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +115,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "b0be1bd35b90a1ef57f67ab9478a22ec6e1ef62c83642b951f11de2f586515ff",
-      "width": 2048
+      "height": 768,
+      "sha256": "f829ae9941084d00ca5b4804a751669b767a646ebef6f4a37949d6902c0dd99b",
+      "width": 768
     }
   ]
 }
